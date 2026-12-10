@@ -66,7 +66,7 @@ Most clients support Dynamic Client Registration, so the OAuth Client ID and Cli
 
 | Tool                      | Access | Description                                               |
 |---------------------------|--------|-----------------------------------------------------------|
-| `whoami`                  | read   | Returns the connected Space, its Organization and plan, the editor address and the access level |
+| `whoami`                  | read   | Returns the connected Space, its plan and Organization    |
 | `data_efficient_list_ctd` | read   | Lists all Content Type Definitions in your Flotiq account |
 | `get_content_type`        | read   | Fetches a single Content Type                             |
 | `list_objects`            | read   | Lists Content Objects of a given Content Type             |
@@ -80,8 +80,8 @@ rules as objects created in the Flotiq editor.
 
 ### Connected Space
 
-`whoami` returns the connected Space and Organization, the plan, the address of the Flotiq editor and the access level
-of the connection (`read` or `write`). The assistant can use it to check which Space it works in.
+`whoami` returns the connected Space (with its plan) and Organization, so the assistant can check which Space it works
+in.
 
 ## Setting up your client
 

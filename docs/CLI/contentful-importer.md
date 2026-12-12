@@ -1,10 +1,9 @@
 ---
+title: Migrate from Contentful to Flotiq (CLI)
+description: "Move content from a Contentful space to Flotiq with one Flotiq CLI command: parameters, what gets imported and the result."
 tags:
   - Developer
 ---
-
-title: Contentful - Flotiq data migration | Flotiq docs
-description: How to migrate Flotiq data from Contentful account
 
 # Migrate Contentful's content to Flotiq
 

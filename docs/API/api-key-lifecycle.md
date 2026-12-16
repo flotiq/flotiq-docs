@@ -13,7 +13,7 @@ This page explains how to safely manage API keys from creation to revocation.
 
 Flotiq supports:
 
-- **Application keys** for broad account-level access,
+- **Application keys** for broad access to one Space,
 - **Scoped API keys** for integration-specific access.
 
 For basic set up, see [API access & scoped keys](./index.md).

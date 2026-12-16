@@ -20,7 +20,7 @@ All keys restrict access to not only CRUD of the Content Objects, but also to th
 
 ## Application API Keys
 
-Every Flotiq account has 2 Application API keys - read-write and read-only. Application keys are system-wide keys, and you can use them to manage all of your Content Objects and Content Type Definitions. Please note, that for most applications you should create User Defined API keys - scoped to a particular set of Content Types and permissions.
+Every Space has 2 Application API keys - read-write and read-only. Application keys work across the whole Space, and you can use them to manage all of its Content Objects and Content Type Definitions. Please note, that for most applications you should create User Defined API keys - scoped to a particular set of Content Types and permissions.
 
 ![](images/api-keys_1.png){: .center .width75 .border}
 
@@ -41,7 +41,7 @@ You can add your own API keys restricted to specific content types (for example 
 
 ![](images/api-keys_3.png){: .center .width75 .border}
 
-You can also mix and match access to content types from your account. To add a new access rule for Content Objects (CO), click `Add Rule`. When the key is complete, save it using the `Save` button.
+You can also mix and match access to content types from your Space. To add a new access rule for Content Objects (CO), click `Add Rule`. When the key is complete, save it using the `Save` button.
 
 ![](images/api-keys_4.png){: .center .width75 .border}
 
@@ -52,6 +52,17 @@ To restrict access for already used keys you can remove all rules or remove the 
 And here you can see how it looks all in the User Interface:
 
 ![](images/api-keys.png){: .center .width75 .border}
+
+## API keys, Spaces and Organizations
+
+Every API key belongs to one Space, and every Space belongs to one Organization. A request authenticated with an API
+key always works on the Space of that key, so you do not need to send a Space or Organization identifier with it.
+
+If you work in several Organizations or Spaces, use a separate key for each Space. Switching the Organization or the
+Space in the Flotiq Panel does not change what your existing keys can access. Keys are not tied to a user: when
+someone leaves a Space, regenerate its keys if that person had copies of them.
+
+See [Spaces](../panel/spaces.md) for more about Spaces and Organizations.
 
 ## Usage
 
@@ -338,9 +349,9 @@ If you accidentally committed your `.env` file to a public repository or in any 
 
 You can use the User Defined API keys and create a key that has a limited scope and permissions. For example - you can easily create a new key that only provides access to `Product` data and set it to be read-only.
 
-### Are the API request limits[^2] calculated on a per-key or per-account basis?
+### Are the API request limits[^2] calculated on a per-key or per-Space basis?
 
-API request limits are assigned to your account, so all your keys' usage will add to the consumption of the API request quotas.
+API request limits come from the plan of the Space, so the usage of all keys of that Space adds to the consumption of its API request quota.
 
 ### Why my API call limit did not reset at the end of the month?
 

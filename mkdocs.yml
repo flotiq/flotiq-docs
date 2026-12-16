@@ -202,6 +202,7 @@ nav:
     - 'Users': panel/users.md
     - 'User Roles': panel/user-roles.md
     - 'Spaces and Organization': panel/spaces.md
+    - 'Working in several Organizations': panel/organizations.md
     - 'Plans and Billing': panel/billing.md
     - 'Support issue reporting': panel/support-issue-reporting.md
     - UI Plugins Development:

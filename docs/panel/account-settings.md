@@ -29,6 +29,10 @@ Typical updates include:
 - Password
 - Email preferences
 
+Only you can change your own name and language. Organization Admins can see your profile, but they cannot edit these fields.
+
+To delete your account, choose `Delete account` in your profile. See [Deleting your account](./organizations.md#deleting-your-account).
+
 ## Organization settings
 
 Use `Organization Settings` to manage account-wide configuration.
@@ -40,6 +44,10 @@ From there, you can:
 - Manage users in the Organization
 - Manage Spaces and usage
 - Access billing and invoices
+- Change the Organization name and image
+- Leave or delete the Organization
+
+If you belong to several Organizations, these settings apply to the Organization you are working in. See [Working in several Organizations](./organizations.md).
 
 ## Role requirements
 
@@ -51,6 +59,7 @@ From there, you can:
 - [Users](./users.md)
 - [User Roles](./user-roles.md)
 - [Spaces and Organization](./spaces.md)
+- [Working in several Organizations](./organizations.md)
 - [Plans and Billing](./billing.md)
 - [Authentication](./authentication.md)
 

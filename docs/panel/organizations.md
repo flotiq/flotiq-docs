@@ -51,8 +51,9 @@ Choose one of the options:
 
 - `Join organization` adds you to the Organization. You keep access to your current Organizations.
 - `Decline` rejects the invitation. To join later, an Organization Admin has to invite you again.
-- `Decide later` closes the invitation. It stays in the `Pending invitations` section of the Organization switcher,
-  where you can `Accept` or `Decline` it at any time.
+- `Decide later` closes the invitation. It stays in the `Pending invitations` section of the Organization switcher.
+  To answer it later, choose `View` next to the invitation, and then `Join organization` or `Decline`. You can also
+  use `Accept` or `Decline` on the `Organizations` page.
 
 The Organization Admins get an email when you accept or decline an invitation.
 

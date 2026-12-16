@@ -31,7 +31,7 @@ If you don't have any new user added, you will see only your own user on the lis
 
 ## Adding new User :fontawesome-solid-triangle-exclamation:{ .pricing-info title="Limits apply" }[^1]
 
-You can invite more team members to your Flotiq project by clicking the `Invite User` button in the Users tab, which opens user editor.
+You can invite more team members to your Flotiq project by clicking the `Invite user` button in the Users tab, which opens user editor.
 
 ![](images/AddUserMenu.png){: .center .border}
 
@@ -64,10 +64,14 @@ Removing a user from the Organization does not delete their Flotiq account, beca
 
 ### What happens after removing a user
 
-- Content created by the deleted user is not removed.
+- Content created by the removed user is not removed.
 - Existing Content Objects stay in place and remain available according to their current status and permissions.
-- Version History entries are preserved. Changes made by a deleted user are still visible in the history as edits made by a deleted account.
-- When the account itself is deleted, the personal data of the user is anonymized in the database.
+- Version History entries are preserved and still show the user as the author of their changes.
+
+When the user deletes their account:
+
+- Their changes are shown in the Version History as edits made by a deleted account.
+- Their personal data is anonymized in the database.
 
 ## Related docs
 

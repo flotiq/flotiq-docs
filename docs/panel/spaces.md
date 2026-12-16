@@ -46,13 +46,18 @@ Roles within an Organization:
 - **Organization Admin** (`ROLE_HEADLESS_ADMIN`): Has full control over organization management, including Spaces, users, and billing, not only within assigned Spaces.
 - **Organization User** (`ROLE_HEADLESS_USER`): Restricted to content and operations within assigned Spaces.
 
+One Flotiq account can belong to several Organizations, with a separate role in each of them.
+See [Working in several Organizations](./organizations.md) for invitations, switching between Organizations,
+leaving and deleting.
+
 ## Related role docs
 
 - For Space-level permissions (`Admin`, `Content Editor`, `Viewer`), see [User Roles](./user-roles.md#role-scope-organization-vs-space).
 
 ## Navigating Through Spaces
 
-Every user with access to one or more Spaces will see a Spaces selector above the main application menu.
+Every user with access to one or more Spaces will see the Organization and Space switcher above the main application menu.
+It lists your Organizations and the Spaces you can open in each of them.
 
 ![Spaces Selector in Flotiq Dashboard](images/DashboardSpaces.png){: .border}
 
@@ -115,6 +120,7 @@ Administrators can manage users outside the Space context.
 This allows Administrators to have an overview of all users within the Organization.
 
 Users can be added independently of Spaces, without being assigned to a specific Space.
+A user invited by email joins the Organization after accepting the invitation; see [Invitations](./organizations.md#invitations).
 
 If a user is assigned to a Space, there are ways to manage their access to space content. If you wish to restrict user actions, consider adding a [Space Role](./user-roles.md) for the user. Users without any assigned role will have unrestricted access to all resources.
 
@@ -133,6 +139,7 @@ To manage subscriptions or download invoices go to organization settings and ope
 ## Related docs
 
 - [Panel overview](./index.md)
+- [Working in several Organizations](./organizations.md)
 - [API access & scoped keys](../API/index.md)
 - [Content Objects](../API/content-objects.md)
 - [Webhooks overview](./webhooks/index.md)

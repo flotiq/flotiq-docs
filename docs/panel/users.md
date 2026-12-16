@@ -35,7 +35,9 @@ You can invite more team members to your Flotiq project by clicking the `Invite 
 
 ![](images/AddUserMenu.png){: .center .border}
 
-When adding new user you have to define its: Email and Name. After saving, an invitation email will be sent to the provided address.
+When adding a new user, enter their email address and choose their Organization role and, optionally, the Spaces they can access. After saving, an invitation email is sent to the provided address. A person without a Flotiq account enters their name when setting the password.
+
+If the email address already has a Flotiq account, the person keeps it and accepts or declines the invitation after logging in. See [Invitations](./organizations.md#invitations).
 
 ![](images/NewUserVerificationEmail.png){:.width50 .center .border}
 
@@ -51,23 +53,26 @@ When browsing users list in `Users` tab from the left panel, you can make change
 
 Here you can change your settings, like your name and password, but also edit your email subscription preferences, or the user.
 
-## Deleting users
+## Removing users from the Organization
 
-Users can be permanently deleted from the project only by an `Organization Admin` user (sometimes labeled `headless admin`).
+Only an `Organization Admin` (sometimes labeled `headless admin`) can remove a user from the Organization.
 
 !!! warning
-    Deleting a user is permanent and cannot be undone.
+    Removing a user cannot be undone. To give the user access again, invite them again.
 
-### What happens after deleting a user
+Removing a user from the Organization does not delete their Flotiq account, because the account can belong to other Organizations. Users delete their own account in their profile; see [Deleting your account](./organizations.md#deleting-your-account).
+
+### What happens after removing a user
 
 - Content created by the deleted user is not removed.
 - Existing Content Objects stay in place and remain available according to their current status and permissions.
 - Version History entries are preserved. Changes made by a deleted user are still visible in the history as edits made by a deleted account.
-- Personal data of the deleted user is anonymized in the database.
+- When the account itself is deleted, the personal data of the user is anonymized in the database.
 
 ## Related docs
 
 - [Panel overview](./index.md)
+- [Working in several Organizations](./organizations.md)
 - [API access & scoped keys](../API/index.md)
 - [Content Objects](../API/content-objects.md)
 - [Webhooks overview](./webhooks/index.md)

@@ -32,7 +32,7 @@ Only an Organization Admin can change the roles of other members.
 
 ### Inviting a user
 
-An Organization Admin invites users from the `Users` tab with the `Invite user` button. Enter the email address,
+An Organization Admin invites users from `Organization Users` with the `Invite user` button. Enter the email address,
 choose the Organization role and, optionally, the Spaces and Space roles.
 
 - If the email address has no Flotiq account yet, the person gets an email with a link to set a password. They
@@ -71,8 +71,8 @@ To switch, open the switcher and choose an Organization or one of its Spaces. Fl
 Organization in the current browser tab. Other open tabs follow the change.
 
 The `Organizations` page in the management menu lists all your Organizations with their Spaces and your role.
-From there you can switch to an Organization, open its settings, manage its Spaces and users (Organization Admin
-only), or leave it. Pending invitations are listed there with the `Accept` and `Decline` buttons.
+From there you can switch to an Organization, open its settings, manage its Spaces and open `Organization Users`
+(Organization Admin only), or leave it. Pending invitations are listed there with the `Accept` and `Decline` buttons.
 
 ![Organizations page](images/Organizations.png){: .border}
 

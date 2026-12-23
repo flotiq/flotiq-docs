@@ -114,7 +114,7 @@ When the administrator changes the plan:
 
 In Flotiq you can migrate your data between spaces using [Flotiq CLI import and export commands](../CLI/migrating-data-between-spaces.md). Using data migration between spaces allows you for easily setting up testing and production environments for your project, with one space being dedicated to testing and the second for running production.
 
-## Manage Users in Organization
+## Organization Users
 
 Administrators can manage users outside the Space context.
 This allows Administrators to have an overview of all users within the Organization.

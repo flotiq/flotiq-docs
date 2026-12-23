@@ -19,15 +19,17 @@ Flotiq has two settings scopes:
 
 ## User account settings
 
-To update your profile data, open the `Users` section and edit your user record.
+To update your profile data, open the menu next to your avatar at the bottom of the sidebar and choose `Profile Settings`.
 
 ![Edit user](images/EditUser.png){: .center .width75 .border}
 
-Typical updates include:
+There you can:
 
-- Display name
-- Password
-- Email preferences
+- Change your first name, last name and language.
+- Change your password: Flotiq sends you an email with a link to the password change form.
+- Delete your account.
+
+Your username and email are read-only. To change your email, contact support at hello@flotiq.com.
 
 Only you can change your own name and language. Organization Admins can see your profile, but they cannot edit these fields.
 

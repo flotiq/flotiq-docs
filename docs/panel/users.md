@@ -8,7 +8,7 @@ tags:
 This page explains how to manage **Users**, including your own settings, using the [Flotiq Dashboard](https://editor.flotiq.com){:target="_blank"}. 
 
 !!! hint
-    Only `Organization Admin` can manage users in an Organization. In API and internal role names, this role is represented as `ROLE_HEADLESS_ADMIN` (legacy wording: `headless admin`). If you do not have this role, you will not see the `Users` tab.
+    Only `Organization Admin` can manage users in an Organization. In API and internal role names, this role is represented as `ROLE_HEADLESS_ADMIN` (legacy wording: `headless admin`). If you do not have this role, you will not see `Organization Users` in the menu.
 
 ## Who can manage users
 
@@ -21,7 +21,7 @@ To manage users, navigate to `Manage Spaces` or `Organization Settings`.
 
 ## Listing users
 
-Click `Users` in the menu on the left to get to users list:
+Click `Organization Users` in the menu on the left to get to the list of users in the Organization:
 
 ![](images/UsersMenu.png){: .center .width75 .border}
 
@@ -31,7 +31,7 @@ If you don't have any new user added, you will see only your own user on the lis
 
 ## Adding new User :fontawesome-solid-triangle-exclamation:{ .pricing-info title="Limits apply" }[^1]
 
-You can invite more team members to your Flotiq project by clicking the `Invite user` button in the Users tab, which opens user editor.
+You can invite more team members to your Flotiq project by clicking the `Invite user` button in `Organization Users`, which opens the user editor.
 
 ![](images/AddUserMenu.png){: .center .border}
 
@@ -47,11 +47,11 @@ Once the new user accepts the invitation, they will be prompted to set a passwor
 
 ## Editing users
 
-When browsing users list in `Users` tab from the left panel, you can make changes to your user by clicking the pencil icon, which will open the `Edit User` tab.
+In `Organization Users`, click the pencil icon next to a user to open their details.
 
 ![](images/EditUser.png){: .center .width75 .border}
 
-Here you can change your settings, like your name and password, but also edit your email subscription preferences, or the user.
+An Organization Admin can change the user's Organization role and the Spaces they can access, with their roles in each Space. The user's name, language, username and email are read-only: only the user can change their own name and language, in their profile. See [Account settings](./account-settings.md#user-account-settings).
 
 ## Removing users from the Organization
 

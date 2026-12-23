@@ -1,5 +1,5 @@
 ---
-description: Generate an OpenAPI API client library and integrate it in Next.js projects, benefit from TypeScript support and code autocompletion in your IDE.
+description: Use the Flotiq API SDK with generated types in Next.js projects, benefit from TypeScript support and code autocompletion in your IDE.
 tags:
   - Developer
 ---
@@ -11,7 +11,7 @@ tags:
 
 ## Introduction
 
-In this short article we will show how to set up a Flotiq content type and use your OpenAPI schema to generate a TypeScript-compatible API client that will integrate seamlessly with your Next.js project. As a result, you will be able to consume any data you store in Flotiq in Next.js with benefits like code completion in your IDE.
+In this short article we will show how to set up a Flotiq content type and use the [Flotiq API SDK](/docs/SDK/sdk-js-ts/) with types generated for your account in your Next.js project. As a result, you will be able to consume any data you store in Flotiq in Next.js with benefits like code completion in your IDE.
 
 ## Prerequisites
 
@@ -60,7 +60,7 @@ For our purpose, the Read-only key is sufficient.
 ![](/docs/API/images/api-keys_1.png){: .center .border}
 
 
-After you obtain your API key, you need to provide it to Codegen and your app.
+After you obtain your API key, you need to provide it to the type generator and your app.
 To do so, just create `.env` file in the app folder with the following content:
 ```
 FLOTIQ_API_KEY=<YOUR_API_KEY>
@@ -72,34 +72,37 @@ Now that you added the API key, you can proceed with the next steps.
 !!! note
     You can read more about [API Keys here.](/docs/API/)
 
-## Flotiq Codegen TS - Flotiq SDK
+## Flotiq API SDK
 
-This package simplifies TypeScript Fetch API integration for your Flotiq project, tailored to your Flotiq account data.
-To build your customized API package, just run this command:
+The [Flotiq API SDK](https://github.com/flotiq/flotiq-api-js-sdk) (`@flotiq/flotiq-api-sdk`) is a type-safe client for the Flotiq API.
+Together with types generated from your content type definitions, it gives you type checking and code completion for your Flotiq data.
 
-To install Flotiq SDK, you can use flotiq-nextjs-setup CLI, that will not only seamlessly generate SDK for your Next.js project but will also add content cache revalidation endpoint, handle draft mode for unpublished content on Flotiq, and more. To use the flotiq-nextjs-setup CLI simply run the setup:
-    ```bash
-    npx flotiq-nextjs-setup
-    ```
-    { data-search-exclude }
-
-If you want to read more about our flotiq-nextjs-setup CLI, refer to our [Flotiq Next.js docs](/docs/CLI/starting-new-project-nextjs/).
-
-If instead you prefer to install only Flotiq SDK manually, do the following steps:
+To set it up, you can use the flotiq-nextjs-setup CLI. It will not only install the SDK and generate types for your Next.js project, but will also add a content cache revalidation endpoint, handle draft mode for unpublished content on Flotiq, and more. To use the flotiq-nextjs-setup CLI simply run the setup:
 
 ```bash
-npx flotiq-codegen-ts generate 
+npx flotiq-nextjs-setup
 ```
 { data-search-exclude }
 
-!!! note 
-    If you make any changes (additions or deletions) to the content type definitions in your Flotiq account,
-    you will need to rerun npx `flotiq-codegen-ts generate` command
+If you want to read more about our flotiq-nextjs-setup CLI, refer to our [Flotiq Next.js docs](/docs/CLI/starting-new-project-nextjs/).
 
-!!! note 
-    You can use the `flotiq-codegen-ts generate --watch` to enable automatic detection of changes to your
-    `Content definitions` by `Flotiq Codegen TS`. This will automatically regenerate the SDK to reflect the current
-    state of your `Content definitions`.
+If instead you prefer to install only the Flotiq SDK manually, do the following steps:
+
+```bash
+npm install @flotiq/flotiq-api-sdk
+npx flotiq-api-typegen
+```
+{ data-search-exclude }
+
+`flotiq-api-typegen` reads `FLOTIQ_API_KEY` from your `.env` file and writes the types for your content types to `flotiq-api.d.ts`.
+
+!!! note
+    If you make any changes (additions or deletions) to the content type definitions in your Flotiq account,
+    you will need to rerun the `npx flotiq-api-typegen` command.
+
+!!! note
+    You can use `npx flotiq-api-typegen --watch` to detect changes to your `Content definitions` automatically.
+    This will regenerate `flotiq-api.d.ts` to reflect the current state of your `Content definitions`.
 
 ## Use the API
 
@@ -107,72 +110,60 @@ We’re almost done! Now you have to edit 2 files in the Next.js repo: 1. `src/a
 
 Let’s start with `page.tsx`. First, we need to connect to Flotiq API, add the following lines to your file
 
-```javascript
+```typescript
 // add this at the beginning of the file, with other imports
-import { FlotiqApi } from '../flotiqApi/index'
+import { Flotiq } from '@flotiq/flotiq-api-sdk';
+import HeroComponent from './components/hero';
 
-const apiKey = process.env.FLOTIQ_API_KEY
+// reads the API key from process.env.FLOTIQ_API_KEY
+const api = new Flotiq();
 
-async function getData(
-    page = 1,
-    limit = 10,
-    filters = undefined,
-    direction = 'asc',
-    orderBy = 'date'
-) : HeroList {
-  const api = new FlotiqApi(apiKey);
-
-  // let's fetch all sections and make sure we hydrate them 
-  return await api.hero.list({
-      page,
-      limit,
-      filters,
-      order_by: orderBy,
-      order_direction: direction,
-      hydrate:1
-  })
-    
+async function getData(page = 1, limit = 10) {
+  // let's fetch all sections and make sure we hydrate them
+  return api.content.hero.list({
+    page,
+    limit,
+    orderBy: 'internal.createdAt',
+    orderDirection: 'asc',
+    hydrate: 1,
+  });
 }
 ```
 { data-search-exclude }
 
 next, let’s update the `Home()` component to display all the sections found:
 
-```bash
+```tsx
 export default async function Home() {
   const list = await getData();
   return (
     <main>
       <div className="bg-white py-24 sm:py-32">
-          {list.data?.map((section, index)=>{
-              return <HeroComponent hero={section}></HeroComponent>
-            });
-          }
-          </div>
+        {list.data.map((section) => (
+          <HeroComponent key={section.id} hero={section} />
+        ))}
+      </div>
     </main>
-  )
+  );
 }
 ```
 { data-search-exclude }
 
 now, let’s create that HeroComponent in the `src/app/components/hero.tsx` file:
 
-```bash
-import { Hero } from "../../../flotiqApi/src";
+```tsx
+import type { HeroHydrated } from '@flotiq/flotiq-api-sdk';
 
 interface HeroProps {
-  hero: Hero
+  hero: HeroHydrated;
 }
 
-export default function HeroComponent({hero} : HeroProps){
-    
-    return (
-            <div>
-             <h3>
-                 {hero.lead_text}
-             </h3>
-            </div>
-    );
+export default function HeroComponent({ hero }: HeroProps) {
+  return (
+    <div>
+      <h3>{hero.lead_text}</h3>
+    </div>
+  );
 }
 ```
 { data-search-exclude }

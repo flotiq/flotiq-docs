@@ -268,7 +268,7 @@ nav:
     - 'Meta-API': Deep-Dives/metaapi.md
     - 'Custom domains in Heroku': Deep-Dives/add-a-custom-domain-to-heroku-for-free.md
     - 'Use Netlify, Zapier and Gatsby to instantly deploy your Flotiq content': 'Deep-Dives/netlify-zapier-gatsby-serverless-deployment-pipeline.md'
-    - 'Use Next.js, TypeScript and OpenAPI with Flotiq content': 'Deep-Dives/nextjs-react-typescript-openapi.md'
+    - 'Use Next.js and TypeScript with Flotiq content': 'Deep-Dives/nextjs-react-typescript-openapi.md'
     - 'Upload media example app': Deep-Dives/upload-media.md
     - 'Build headless no-code website Divhunt': Deep-Dives/divhunt.md
     - 'Build headless no-code website Webstudio': Deep-Dives/webstudio.md

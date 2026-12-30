@@ -182,11 +182,11 @@ nav:
       - 'Custom Links': panel/Plugins/Custom-links.md
       - 'Slug': panel/Plugins/Slug.md
       - 'Surfer SEO ': panel/Plugins/Surfer-seo.md
-      - 'Multilingual': panel/Plugins/Multilingual.md
+      - 'Multilingual (retired)': panel/Plugins/Multilingual.md
       - 'Live Preview': panel/Plugins/Live-preview.md
       - 'Content Preview': panel/Plugins/Content-preview.md
       - 'Cloudflare Stream': panel/Plugins/Cloudflare-stream.md
-      - 'Singleton Types': panel/Plugins/Singleton-types.md
+      - 'Singleton Types (retired)': panel/Plugins/Singleton-types.md
       - 'Google Search Console': panel/Plugins/Google-search-console.md
       - 'Kanban Board': panel/Plugins/Kanban-board.md
       - 'ChatGPT FAQ Generator': panel/Plugins/ChatGPT-faq-generator.md
@@ -206,7 +206,7 @@ nav:
     - 'Account Settings': panel/account-settings.md
     - 'Authentication': panel/authentication.md
     - 'Access control': panel/access-control.md
-    - 'SSO': panel/sso.md
+    - 'Sign in with Microsoft, GitHub or Google': panel/sso.md
     - 'Users': panel/users.md
     - 'User Roles': panel/user-roles.md
     - 'Spaces and Organization': panel/spaces.md

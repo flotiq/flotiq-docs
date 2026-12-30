@@ -9,7 +9,7 @@ tags:
 
 # Authentication
 
-Flotiq supports standard login and enterprise single sign-on. Access after login depends on your assigned role and Space.
+Flotiq supports login with email and password, and sign-in with a Microsoft, GitHub or Google account. Access after login depends on your assigned role and Space.
 
 ## Standard account flow
 
@@ -24,21 +24,19 @@ Typical user access flow:
 
 ![Set password](images/NewUserEnterPswd.png){: .center .border}
 
-## Enterprise SSO flow
+## Sign in with Microsoft, GitHub or Google
 
-Organizations on Enterprise plans can use Active Directory SSO.
+On the login page, users can click **Continue with Microsoft**, **Continue with GitHub** or **Continue with Google**
+instead of typing a password. Flotiq matches the account by its email address:
 
-SSO is typically configured by an `Organization Admin` together with an IT identity administrator.
+- if a Flotiq account with that email exists, the user signs in to it,
+- if not, Flotiq creates a new account with its own organization and Space.
 
-![SSO login](images/sso-frontend.png){: .border}
+Invite users with the same email address they use for Microsoft, GitHub or Google, so that they join your organization.
+See [Sign in with Microsoft, GitHub or Google](./sso.md) for details.
 
-With SSO enabled:
-
-- users are automatically authenticated by the company login system (identity provider),
-- the login form is skipped when authentication succeeds,
-- standard login remains available as a fallback when SSO cannot authenticate the user.
-
-For setup prerequisites and rollout steps, see [SSO](./sso.md).
+!!! note
+    Automatic sign-in through a company Active Directory (LDAP) is no longer available.
 
 ## Authentication and authorization
 
@@ -59,7 +57,7 @@ For API keys and scoped access, see [API access & scoped keys](../API/index.md).
 
 ## Related docs
 
-- [SSO](./sso.md)
+- [Sign in with Microsoft, GitHub or Google](./sso.md)
 - [Users](./users.md)
 - [User Roles](./user-roles.md)
 - [Access control](./access-control.md)

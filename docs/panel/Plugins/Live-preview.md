@@ -24,6 +24,11 @@ Flotiq offers two preview plugins for different use cases:
 
 Choose **Live Preview** if you want real-time synchronization between your editor and website. Choose **Content Preview** if you need a simple way to preview your draft content.
 
+## Requirements
+
+- Live Preview plugin **0.8.1 or newer**. Older versions do not work with the current Flotiq collaboration server. Update the plugin in `Plugins` if your Space uses an older version.
+- A site that uses [@flotiq/nextjs-live-preview](https://www.npmjs.com/package/@flotiq/nextjs-live-preview) **0.8.0 or newer**, with Next.js 15 or newer, React 19 or newer and the Flotiq API SDK 0.6 or newer. Versions before 0.8.0 do not work with the current collaboration server; see the migration notes in the package README.
+
 ## Installing Live Preview Plugin
 
 Find in the right sidebar panel `Plugins` and select.
@@ -44,13 +49,15 @@ Next, fill in the details and click `Save changes` to complete your plugin setup
 
 * **Page base URL** - To start, you may want to use `http://localhost:3000` to easily navigate between Flotiq and your local development environment. This will be accessible to all developers working on the site locally. Once you have your page deployed and publicly visible, you should change this URL.
 
-* **Client Authorisation Key** - This key grants access to view live preview data on your website. Make sure to define it in your application's environment variables. Without validating this key, everybody can see your live preview data. This key is defined by you.
+* **Client Authorisation Key** - optional. A key you define yourself and store in your application's environment variables. The plugin adds it to the preview link as the `editor_key` URL parameter, and your site's live preview route compares it with its own value. Without this check, anyone who knows the preview route can see your draft content.
 
-* **API Key** - Flotiq API key used to authorize websocket connection.
+* **API key** - required. A read-only [scoped API key](../../API/index.md) for the content types you preview. Your site uses it to read the edited object and to connect to the Flotiq collaboration server.
 
-* **Content types** - Specify the types of content for which you want the plugin to generate links and show live preview.
+* **Links configuration** - one or more entries, each with:
 
-* **Page route template** - Define the URL template for your content pages. For example, you might use /post/{slug}, where {slug} corresponds to a specific field in your content type, such as the post's title or ID. You can also use nested fields, like {internal.createdAt}, or list fields, such as {addresses[0].city}. This flexibility allows you to customize how your content URLs are structured.
+    * **Content types** - the content types for which the plugin generates links and shows the live preview.
+
+    * **Page route template** - the URL template of your content pages. For example, you might use `/post/{slug}`, where `{slug}` corresponds to a field of your content type, such as the post's slug or ID. You can also use nested fields, like `{internal.createdAt}`, or list fields, such as `{addresses[0].city}`. The plugin also sends the fields used in the template to your site as `identifyingFields`, so the site can match list requests (for example a request by slug) to the edited object.
 
 Now it's time to integrate your application with live preview plugin.
 
@@ -59,7 +66,9 @@ Now it's time to integrate your application with live preview plugin.
 You can integrate live preview functionality into any project by responding to events sent by the Live Preview plugin during content editing.
 
 We've prepared a Next.js integration that allows you to add live preview support to your project in just a few steps.
-Documentation and setup instructions for integrating it into your Next.js project can be found in the [@floiq/nextjs-live-preview](https://www.npmjs.com/package/@flotiq/nextjs-live-preview) package.
+Documentation and setup instructions for integrating it into your Next.js project can be found in the [@flotiq/nextjs-live-preview](https://www.npmjs.com/package/@flotiq/nextjs-live-preview) package.
+
+By default, the package connects to the public Flotiq collaboration server, `wss://collab-gateway.flotiq.com`. To use another server, for example on a dedicated Flotiq installation, set `NEXT_PUBLIC_WEBSOCKET_ENDPOINT` (and, for server-side reads, `WEBSOCKET_ENDPOINT`) in your application's environment variables.
 
 ![Live preview components](images/live-preview/live-preview-components.png){: .center .width50 .border}
 
@@ -81,6 +90,14 @@ In this view you can:
 - change the viewport of the application
 - open application in the new tab
 - close the preview
+
+The preview needs a saved object. For a new object, save it first; until then, the plugin shows *Save the content to enable preview*.
+
+If [real-time collaboration](../ContentObjects/collaboration-and-autosave.md) is turned on in the Space, the plugin does not open a second connection to the collaboration server. The preview uses the collaboration session of the form.
+
+### Preview on localhost
+
+When the `Page base URL` points to `localhost` (or `127.0.0.1`), the browser may ask for permission to let the Flotiq Panel connect to your computer's local network. Allow it. If the permission is blocked, the plugin shows *Live preview is unavailable*. Open the site settings next to the browser's address bar, allow the local network access, and refresh the preview.
 
 ## Related docs
 

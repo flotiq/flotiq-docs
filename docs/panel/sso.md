@@ -1,71 +1,56 @@
 ---
-title: Single Sign-On (SSO)
-description: How SSO works in Flotiq and what administrators need before setup.
+title: Sign in with Microsoft, GitHub or Google
+description: Sign in to the Flotiq Panel with a Microsoft, GitHub or Google account instead of a password.
 tags:
   - Content Creator
   - Developer
+  - Administrator
 ---
 
-## Active Directory Single Sign-On (Enterprise)
+# Sign in with Microsoft, GitHub or Google
 
-!!! note
-    SSO setup is usually performed by an `Organization Admin` with support from an IT identity administrator.
+Besides email and password, you can sign in to the Flotiq Panel with an account you already have:
 
-### Overview  
-Active Directory Single Sign-On (AD SSO) allows users to access the application using their company credentials. This feature is available as part of the Enterprise offering and is designed for organizations that manage user identities centrally.
+- **Microsoft** - a personal Microsoft account or a work or school account (Microsoft Entra ID, formerly Azure Active Directory),
+- **GitHub**,
+- **Google**.
 
-With AD SSO enabled, users are logged in automatically without entering a username and password.
+!!! note "Active Directory single sign-on was removed"
+    Earlier versions of Flotiq could sign users in automatically through the company Active Directory (LDAP). This
+    option is no longer available. Users who signed in that way can set a password with **Forgot your password?** on the
+    login page, or use **Continue with Microsoft** if their company uses Microsoft work accounts.
 
-### Prerequisites
+## How to sign in
 
-- Enterprise plan with SSO support
-- Organization identity system configured by IT (for example Active Directory)
-- Matching user identifier between Flotiq and your identity system
-- Admin access to Flotiq organization settings
+1. Open the Flotiq Panel login page.
+2. Click **Continue with Microsoft**, **Continue with GitHub** or **Continue with Google**.
+3. Sign in to that service, if you are not signed in already, and allow Flotiq to read your name and email address.
+4. You return to the Flotiq Panel, signed in.
 
-![Flotiq dashboard](images/sso-frontend.png){: .border}
+## How Flotiq matches your account
 
+Flotiq finds your Flotiq account by the **email address** of the Microsoft, GitHub or Google account:
 
-### How It Works  
-When a user opens the application, the system checks their identity provided by the organization’s authentication system. If the user is recognized, access is granted immediately.
+- **The email belongs to a Flotiq account** - you sign in to that account, with its organization, Spaces and roles. The
+  password of the account keeps working.
+- **There is no Flotiq account with that email** - Flotiq creates a new account with its own organization and Space, as
+  when you register. If someone already invited this email address to their organization, the invitation is accepted.
+- **The account is disabled** - sign-in is refused. Ask your `Organization Admin` to enable the account again.
 
-If the user cannot be authenticated through SSO, they can still log in using the standard login form.
+To join your company's organization with one of these buttons, ask your `Organization Admin` to invite the same email
+address that your Microsoft, GitHub or Google account uses. Otherwise you end up in a new, separate organization.
 
-### Setup sequence
+## Troubleshooting
 
-1. Confirm prerequisites with your IT team.
-2. Configure SSO settings in your organization setup.
-3. Verify user identifier mapping.
-4. Test login with a pilot admin account.
-5. Roll out to other users.
-
-### Key Benefits  
-- Seamless login experience without passwords  
-- Centralized user management handled by your organization  
-- Increased security through trusted identity providers  
-- Reduced need for password resets and support  
-
-### User Access  
-User access is based on a unique identifier assigned to each user. This identifier must match the one provided by the organization’s identity system.
-
-### Behavior  
-- Users are automatically logged in when accessing the application  
-- No login form is shown when authentication is successful  
-- If authentication fails, a standard login option is available  
-
-### Fallback behavior
-
-Keep at least one administrator account tested with standard login during rollout. This helps maintain access if SSO mapping is misconfigured.
-
-### Use Cases  
-- Companies using Active Directory or similar identity systems  
-- Organizations that require centralized authentication  
-- Enterprise environments with strict security and access policies  
+- *We cannot get the email from your account* - your Microsoft account does not share an email address. Add an email
+  address to the account, or sign in with email and password.
+- *Github verification error, try again* - the GitHub sign-in expired or was cancelled. Start again from the login page.
+- *Your account is currently unavailable* - the Flotiq account is disabled. Contact your `Organization Admin` or
+  hello@flotiq.com.
 
 ## Related docs
 
-- [Panel overview](./index.md)
+- [Authentication](./authentication.md)
+- [Account settings](./account-settings.md)
+- [User Roles](./user-roles.md)
 - [API access & scoped keys](../API/index.md)
-- [Content Objects](../API/content-objects.md)
-- [Webhooks overview](./webhooks/index.md)
-

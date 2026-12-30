@@ -157,13 +157,19 @@ nav:
         - Overview: panel/SpaceSettings/index.md
         - Content Preview: panel/SpaceSettings/content-preview.md
         - Custom Links: panel/SpaceSettings/custom-links.md
+        - Content Translations: panel/translations.md
+        - SharePoint: panel/SpaceSettings/sharepoint.md
+        - Manage Space data: panel/SpaceSettings/manage-data.md
     - 'Content types': panel/content-types.md
+    - 'Singleton content types': panel/singleton-types.md
     - 'Predefined Content Types': panel/predefined-content-types.md
     - 'Content objects':
       - 'Overview': panel/ContentObjects/index.md
+      - 'Content object tables': panel/ContentObjects/object-tables.md
       - 'Field types': panel/ContentObjects/field-types.md
       - 'Draft & Public': panel/ContentObjects/draft-public.md
       - 'Publication scheduling': panel/ContentObjects/publication-scheduling.md
+      - 'Collaboration and autosave': panel/ContentObjects/collaboration-and-autosave.md
       - 'Generating slugs': panel/ContentObjects/slugs.md
       - 'Duplication': panel/ContentObjects/duplication.md
       - 'Advanced duplication patterns': panel/ContentObjects/duplication-advanced.md
@@ -186,6 +192,8 @@ nav:
       - 'ChatGPT FAQ Generator': panel/Plugins/ChatGPT-faq-generator.md
       - 'Display Content Type image in Object forms': panel/Plugins/Content-types-image-in-co-form.md
       - 'Color Picker': panel/Plugins/Color-picker.md
+      - 'Data Model Diagram': panel/Plugins/Data-model-diagram.md
+      - 'Migratiq Guide': panel/Plugins/Migratiq-guide.md
     - Webhooks:
       - 'Overview': panel/webhooks/index.md
       - 'Async CO webhooks': panel/webhooks/async-co-webhook.md
@@ -202,8 +210,10 @@ nav:
     - 'Users': panel/users.md
     - 'User Roles': panel/user-roles.md
     - 'Spaces and Organization': panel/spaces.md
+    - 'Export, import and synchronization': panel/SpaceSettings/export-import-sync.md
     - 'Plans and Billing': panel/billing.md
     - 'Support issue reporting': panel/support-issue-reporting.md
+    - 'Notification center': panel/notification-center.md
     - UI Plugins Development:
       - 'Getting started': panel/PluginsDevelopment/plugins.md
       - 'Examples': panel/PluginsDevelopment/plugin-examples.md
@@ -233,6 +243,7 @@ nav:
     - Next.js:
       - 'Flotiq Next.js starters': Universe/nextjs/nextjs-starters.md
       - 'Flotiq Next.js Setup CLI': Universe/nextjs/nextjs-setup.md
+      - 'Flotiq Sections for Next.js': Universe/nextjs/flotiq-sections-next.md
     - MCP Server:
       - 'Overview': Universe/MCP/index.md
       - 'ChatGPT': Universe/MCP/chatgpt.md
@@ -240,6 +251,7 @@ nav:
       - 'VS Code Copilot': Universe/MCP/copilot.md
       - 'Codex': Universe/MCP/codex.md
       - 'GitHub Copilot CLI': Universe/MCP/copilot-cli.md
+      - 'Cursor': Universe/MCP/cursor.md
     - 'Gatsby': Universe/gatsby.md
     - 'Meta-API': Universe/metaapi.md
     - 'Postman': Universe/postman.md

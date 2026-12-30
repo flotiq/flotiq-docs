@@ -8,10 +8,10 @@ tags:
 
 # Media Library
 
-The Media Library has 2 sections:
+The Media Library has these sections:
 
-* Uploaded files - shows files currently uploaded by the user, as well as those downloaded from Unsplash
-* Stock photos - allows to browse through and download images from Unsplash.
+* `Uploaded files` - shows files uploaded by users of the Space, as well as images downloaded from Unsplash.
+* `Stock photos` - lets you browse and download images from Unsplash. This tab is available only when the Unsplash integration is turned on for your Flotiq installation.
 
 ## Uploaded files :fontawesome-solid-triangle-exclamation:{ .pricing-info title="Limits apply" }[^1]
 
@@ -19,9 +19,66 @@ This section of the Media Library gives you access to all of your files that you
 
 ![Flotiq Media Library](./images/MediaLibrary-home.png){: .border}
 
+### Filter uploaded files
+
+Use the filters above the file list to narrow it down:
+
+- `Search by name...` - finds files by name.
+- `Search by tag...` - shows files with the selected [media tags](#media-tags).
+- `Search by extension...` - shows files with the selected extensions. Use the presets in the `Check all` group to select a whole group of extensions at once:
+    - `Images` - gif, png, jpg, jpeg, bmp, webp, svg, ico, cur, tiff,
+    - `Videos and audio` - midi, mp3, webm, ogg, ogv, oga, ogx, spx, wav, mp4,
+    - `Documents` - txt, pdf, json, doc, docx, xls, xlsx, odt, ods, ppt, pptx,
+    - `Archives` - zip, gzip.
+- `Sort by...` and `Order...` - change the order of the list.
+
+Click a preset again to clear all extensions from that group.
+
 ### Title and ALT properties for images
 
 When editing an image, you can now add an optional `title` and `alt` text fields, which you can later use to provide the value for `title` or `alt` attributes for images in your project. You can modify both fields in the media editing screen for each uploaded image.
+
+### Edit a media file
+
+To edit a file, click the edit button on the file in `Uploaded files`. The `Edit Media` screen opens. There you can:
+
+- change the file name, `title`, and `alt` text,
+- create [variants](#variants) of an image,
+- replace the file with a new version,
+- see where the file is used. The list of content objects that reference the file is shown under the file details.
+
+Save the form to keep changes to the name, `title`, `alt`, and variants. Replacing the file is saved separately, as described below.
+
+<!-- screenshot: Edit Media screen with the file details panel and the Replace file button -->
+
+### Replace a file
+
+Replace a file when you need a new version of it, for example a corrected image or an updated PDF. The media object keeps its ID and its URL, so every content object, website, and application that uses the file shows the new version. You do not need to update any references.
+
+To replace a file:
+
+1. Open the file in `Edit Media`.
+2. In the file details on the right, click `Replace file`.
+3. Select or drop the new file.
+4. Click `Replace`.
+5. Flotiq asks you to confirm and shows in how many places the file is used. Click `Replace` again to confirm.
+
+<!-- screenshot: Replace file modal with the accepted extension hint -->
+
+The new file must have the same extension and the same file type (MIME type) as the current file. For example, you can replace a `.png` file only with another PNG image. To change the file type, upload a new file instead.
+
+When you replace a file:
+
+- the `title`, `alt` text, and tags stay unchanged,
+- all variants of the image are removed, because they were created for the old image. Create them again if you need them,
+- the used storage of the Space is updated with the size of the new file.
+
+!!! warning
+    Replacing a file cannot be undone. The previous version of the file is not kept.
+
+You need a role that can both create and update media to replace a file. Without these permissions, the `Replace file` button is disabled.
+
+To replace a file with the API, send a `PUT` multipart request with the new file in the `file` field to `/api/media/{mediaId}`. See [Working with media using API](../API/media-library.md).
 
 ## Stock photos
 
@@ -31,6 +88,19 @@ All Unsplash images are available to use for free and Flotiq takes care of the n
 In order to use images from Unsplash - you need to download them to your library first. This is a very simple operation - once you select an image you like, simply click the download icon on that image, and it will momentarily appear in your `Uploaded files`.
 
 ![Downloading from Unsplash](./images/MediaLibraryUnsplash.png){: .border}
+
+### Filter stock photos
+
+Use the filters above the Unsplash images to narrow down the results:
+
+- `Search by tag...` - searches Unsplash images by keyword.
+- `Search by orientation...` - `Landscape`, `Portrait`, or `Squarish`.
+- `Search by dominant color...` - `Black and white`, `Black`, `White`, `Yellow`, `Orange`, `Red`, `Purple`, `Magenta`, `Green`, `Teal`, or `Blue`.
+
+You can combine the filters.
+
+!!! note
+    The `Stock photos` tab is optional. The Unsplash integration can be turned off for a whole Flotiq installation, for example a dedicated deployment. When it is off, the Media Library does not show the `Stock photos` tab.
 
 ## Variants
 

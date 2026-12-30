@@ -158,6 +158,43 @@ in such case please check the following:
 1. Make sure the remote system is returning a proper `200` or `400` response, as described above.
 2. Check the remote system's logs to verify the cause of misbehavior.
 
+## Sync webhook errors in the content object form
+
+When a sync webhook stops a save in the Flotiq Panel, the content object form shows what the webhook returned, so you can find the cause without leaving the editor.
+
+### Error details
+
+If a sync webhook stops the save, for example because it returns an error or a response that Flotiq cannot process, the form keeps your changes and shows a notice at the top:
+
+`Error occurred while processing sync webhook:` with a `See details` button.
+
+<!-- screenshot: content object form with the red sync webhook error notice above the fields -->
+
+Click `See details` to open the `Sync Webhook execution log` window. It shows:
+
+- **Error** - the error messages for the webhook response, for example which required response properties (`type`, `event`, `subject`, `payload`) are missing or have wrong values, and the name of the webhook.
+- **Payload received by server** - the raw response body that your webhook returned, when its content type is `application/json`. For other content types, the window shows `Unsupported response content-type` with the type that was returned. If Flotiq cannot read the error details at all, the window shows `Failed to parse response from webhook`.
+
+<!-- screenshot: "Sync Webhook execution log" window with the Error box and the received payload -->
+
+Use these details together with the response formats described in [Mutating webhooks](#mutating-webhooks) and [Validating webhooks](#validating-webhooks). The notice disappears the next time you save the object.
+
+### Webhook Logs panel
+
+When you edit an existing object, the sidebar of the form has a `Webhook Logs` panel. It lists the enabled webhooks that run for this content type, including webhooks set up for all content types.
+
+- The dot next to each webhook shows the result of its latest logged call: green for success, red for an error, grey when there are no logs.
+- Click a webhook name to open its latest execution logs (up to 100 entries).
+- Click the pencil icon to edit the webhook without leaving the object.
+- Click `Refresh` to load the latest logs.
+
+<!-- screenshot: Webhook Logs panel in the content object sidebar -->
+
+The panel is visible to users who have access to webhooks.
+
+!!! Note
+    Execution logs are recorded for asynchronous webhooks, see [Webhook execution logs](./async-co-webhook.md#webhook-execution-logs). To check why a sync webhook failed, use the error details described above.
+
 ## Related docs
 
 - [Panel overview](../index.md)

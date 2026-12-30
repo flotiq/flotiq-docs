@@ -53,6 +53,8 @@ To manage API keys in the Flotiq Panel:
 2. Go to `API Keys` in the left menu.
 3. Create, scope, regenerate, or remove keys as needed.
 
+To regenerate a key, you must type its name in the confirmation window. This prevents accidental regeneration, which would break every application that uses the key. See [Regenerate a key in the Panel](../API/api-key-lifecycle.md#regenerate-a-key-in-the-panel).
+
 Use separate scoped API keys for each integration and environment.
 
 ## Practical permission model

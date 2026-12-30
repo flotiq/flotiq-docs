@@ -1,9 +1,18 @@
 ---
-title: Multilingual
-description: This plugin helps you manage multilingual data in Flotiq and includes built-in DeepL integration for automatic translations.
+title: Multilingual plugin (retired)
+description: The Multilingual plugin is retired. Content Translations, built into Flotiq, replace it.
 tags:
   - Developer
 ---
+
+!!! warning "This plugin is retired"
+    The Multilingual plugin is no longer available in the plugin list, and it is not developed any more. Translations
+    and DeepL integration are now built into Flotiq: see [Content Translations](../translations.md). Flotiq moved the
+    plugin's settings (languages, DeepL API key and content types) to Content Translations, and translations saved with
+    the plugin stay in your objects. See
+    [Moving from the Multilingual plugin](../translations.md#moving-from-the-multilingual-plugin).
+
+    This page describes the old plugin and is kept for reference only. You can uninstall the plugin.
 
 Multilingual plugin is an advanced plugin that allows easy addition and management of translations while editing objects. It supports multiple languages, lets users define and manage their own language sets, and includes DeepL integration for automatic translations.
 

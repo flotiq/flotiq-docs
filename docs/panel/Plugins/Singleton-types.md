@@ -1,9 +1,17 @@
 ---
-title: Singleton Types plugin
-description: The plugin allows setting selected content types as singletons, redirecting object views to creation or editing skipping the content objects grid.
+title: Singleton Types plugin (retired)
+description: The Singleton Types plugin is retired. Singleton content types, built into Flotiq, replace it.
 tags:
   - Developer
 ---
+
+!!! warning "This plugin is retired"
+    The Singleton Types plugin is no longer available in the plugin list, and it is not developed any more. Singletons
+    are now built into the content type editor: see [Singleton content types](../singleton-types.md). Flotiq marked the
+    content types selected in the plugin as singletons. See
+    [Moving from the Singleton Types plugin](../singleton-types.md#moving-from-the-singleton-types-plugin).
+
+    This page describes the old plugin and is kept for reference only. You can uninstall the plugin.
 
 The plugin allows setting selected content types as singletons, redirecting object views to creation or editing skipping the content objects grid.
 

@@ -31,14 +31,17 @@ Besides email and password, you can sign in to the Flotiq Panel with an account 
 
 Flotiq finds your Flotiq account by the **email address** of the Microsoft, GitHub or Google account:
 
-- **The email belongs to a Flotiq account** - you sign in to that account, with its organization, Spaces and roles. The
-  password of the account keeps working.
+- **The email belongs to a Flotiq account** - you sign in to that account, with all its organizations, Spaces and
+  roles. The password of the account keeps working. Pending invitations to other organizations stay pending: accept or
+  decline them in the Flotiq Panel after you sign in.
 - **There is no Flotiq account with that email** - Flotiq creates a new account with its own organization and Space, as
-  when you register. If someone already invited this email address to their organization, the invitation is accepted.
+  when you register.
 - **The account is disabled** - sign-in is refused. Ask your `Organization Admin` to enable the account again.
 
-To join your company's organization with one of these buttons, ask your `Organization Admin` to invite the same email
-address that your Microsoft, GitHub or Google account uses. Otherwise you end up in a new, separate organization.
+To work in your company's organization, ask your `Organization Admin` to invite the email address that your
+Microsoft, GitHub or Google account uses. If you signed in before you were invited, you already have your own
+organization; the invitation then adds the company's organization to your account, and you switch between them in the
+Flotiq Panel.
 
 ## Troubleshooting
 

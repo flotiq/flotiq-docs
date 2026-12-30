@@ -32,7 +32,8 @@ instead of typing a password. Flotiq matches the account by its email address:
 - if a Flotiq account with that email exists, the user signs in to it,
 - if not, Flotiq creates a new account with its own organization and Space.
 
-Invite users with the same email address they use for Microsoft, GitHub or Google, so that they join your organization.
+Invite users with the same email address they use for Microsoft, GitHub or Google. A user can belong to several
+organizations, so an invitation works also for someone who already signed in and has an organization of their own.
 See [Sign in with Microsoft, GitHub or Google](./sso.md) for details.
 
 !!! note

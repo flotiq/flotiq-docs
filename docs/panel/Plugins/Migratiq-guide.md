@@ -14,8 +14,6 @@ some work is usually left: a few entries may need a manual fix, your website sti
 CMS is still running. The Migratiq Guide plugin shows these remaining steps as a checklist on the dashboard of the Space,
 so your team can finish the migration in Flotiq.
 
-<!-- screenshot: dashboard with the "After migration" section, title "Finish your move to Flotiq" and the three steps -->
-
 ## How the plugin is enabled
 
 You do not need to install the plugin yourself. Migratiq enables it at the end of an import and saves the summary of the
@@ -51,8 +49,6 @@ next to the entry ID, with the main language first.
 Tick off each item when you have checked it, or tick a whole group at once. **Show more** loads the next 50 items of a
 long group. When you are done, click **I've checked everything**.
 
-<!-- screenshot: step 1 expanded with a group of simplified entries, checkboxes and Edit in Flotiq links -->
-
 ### 2. Switch your website to Flotiq
 
 This step helps you point your website or mobile app at Flotiq instead of the old CMS. Its title depends on what you
@@ -77,8 +73,6 @@ without secrets, so fill in the address and headers in [Webhooks](../webhooks/in
 
 When your website or app reads from Flotiq, click the confirmation button at the end of the step, for example
 **My website reads from Flotiq**.
-
-<!-- screenshot: step 2 expanded with Download the AI kit, the prompt and Copy the prompt -->
 
 ### 3. Turn off the old CMS
 

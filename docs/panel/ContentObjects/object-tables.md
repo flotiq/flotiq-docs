@@ -10,7 +10,7 @@ tags:
 When you open a content type in the `Content` section, Flotiq lists its objects in a table.
 This page explains how to find objects with filters and how to adjust the table to your needs.
 
-<!-- screenshot: objects table of a content type with two filters applied, a thumbnail column and the column settings gear -->
+![Objects table with a filter, a thumbnail column and the column settings gear](../images/object-table-filters.png){: .border .center}
 
 ## Filter objects
 

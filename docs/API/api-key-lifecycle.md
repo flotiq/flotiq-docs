@@ -64,7 +64,7 @@ To prevent accidental regeneration, Flotiq asks you to type the name of the key:
 3. In the confirmation window, type the key name in the `Type the API key name` field, exactly as it is shown on the list. Leading and trailing spaces are ignored.
 4. Click `Regenerate`.
 
-<!-- screenshot: Regenerate API key confirmation window with the "Type the API key name" field -->
+![Regenerate API key confirmation window](images/regenerate-api-key.png){: .border .center}
 
 If the name does not match, Flotiq shows `The entered key name does not match.` and does not regenerate the key. The same confirmation applies to application keys and scoped API keys.
 

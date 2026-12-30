@@ -60,7 +60,7 @@ To customize the Dashboard:
     - To change the order, drag the panels in the sidebar or on the Dashboard. You can also drag a panel between `Active` and `Available`.
 5. Click `Save changes` and confirm.
 
-<!-- screenshot: Dashboard in edit mode with the Edit Dashboard sidebar showing Active and Available groups -->
+![Edit Dashboard sidebar with Active and Available panels](images/dashboard-customize.png){: .border .center}
 
 To leave without saving, click `Cancel` and confirm `Discard changes`.
 
@@ -86,7 +86,7 @@ The `Latest updates` panel lists the 10 most recently updated content objects an
 
 You can search the list, filter it by status, title, content type, and dates, and sort it by any other column. The `Updated by` column cannot be used for sorting or filtering.
 
-<!-- screenshot: Latest updates panel with the Updated by column -->
+![Your latest updates panel with the Updated by column](images/dashboard-latest-updates.png){: .border .center}
 
 ## Common checks
 

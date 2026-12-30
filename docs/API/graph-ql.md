@@ -45,7 +45,7 @@ The Flotiq Panel links to a GraphQL explorer, where you can write and run GraphQ
 
 To open the explorer, click `GraphQL explorer` in the left menu of the Panel, below `API Docs`. The explorer opens in a new browser tab.
 
-<!-- screenshot: Panel left menu with the GraphQL explorer item -->
+![Left menu with the GraphQL explorer item](../panel/images/menu-graphql-explorer.png){: .border .center}
 
 The explorer is authenticated with the read-only application API key of the current Space. The key is passed in the `auth_token` query parameter of the explorer URL. Because of that:
 

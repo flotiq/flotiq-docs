@@ -168,14 +168,14 @@ If a sync webhook stops the save, for example because it returns an error or a r
 
 `Error occurred while processing sync webhook:` with a `See details` button.
 
-<!-- screenshot: content object form with the red sync webhook error notice above the fields -->
+![Sync webhook error notice above the form fields](../images/sync-webhook-error.png){: .border .center}
 
 Click `See details` to open the `Sync Webhook execution log` window. It shows:
 
 - **Error** - the error messages for the webhook response, for example which required response properties (`type`, `event`, `subject`, `payload`) are missing or have wrong values, and the name of the webhook.
 - **Payload received by server** - the raw response body that your webhook returned, when its content type is `application/json`. For other content types, the window shows `Unsupported response content-type` with the type that was returned. If Flotiq cannot read the error details at all, the window shows `Failed to parse response from webhook`.
 
-<!-- screenshot: "Sync Webhook execution log" window with the Error box and the received payload -->
+![Sync Webhook execution log window](../images/sync-webhook-log.png){: .border .center}
 
 Use these details together with the response formats described in [Mutating webhooks](#mutating-webhooks) and [Validating webhooks](#validating-webhooks). The notice disappears the next time you save the object.
 
@@ -187,8 +187,6 @@ When you edit an existing object, the sidebar of the form has a `Webhook Logs` p
 - Click a webhook name to open its latest execution logs (up to 100 entries).
 - Click the pencil icon to edit the webhook without leaving the object.
 - Click `Refresh` to load the latest logs.
-
-<!-- screenshot: Webhook Logs panel in the content object sidebar -->
 
 The panel is visible to users who have access to webhooks.
 

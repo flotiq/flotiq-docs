@@ -74,7 +74,7 @@ If some of your changes do not fit the new structure, the window lists them unde
 - `Field type changed` - the field now has a different type.
 - `List item type changed` - the type of a field inside a list changed.
 
-<!-- screenshot: "Content structure has changed" window with the list of changes that will be lost -->
+![Content structure has changed window](../images/content-structure-changed.png){: .border .center}
 
 This check runs only for objects that are already saved, not when you add or duplicate an object.
 
@@ -88,7 +88,7 @@ Autosave is turned on per content type:
 2. Turn on the `Auto save mode` switch (next to the `Draft & Public` switch).
 3. Save the content type definition.
 
-<!-- screenshot: content type definition form with the Auto save mode switch -->
+![Content type definition form with the Auto save mode switch](../images/ctd-autosave-singleton.png){: .border .center}
 
 The setting is stored in the `autoSave` property of the content type definition, so you can also set it through the [API](../../API/content-types.md):
 

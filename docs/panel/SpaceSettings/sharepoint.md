@@ -22,7 +22,7 @@ An `Organization Admin` turns the integration on for each Space:
 2. In the top section, next to the Space name and ID, turn on **SharePoint browsing**.
 3. Select **Save**.
 
-<!-- screenshot: Space Settings top section with the SharePoint browsing switch -->
+![Space Settings with the SharePoint browsing switch](../images/space-settings/space-settings-top.png){: .border .center}
 
 The Media Library of the Space now has a **SharePoint files** tab.
 
@@ -38,7 +38,7 @@ user, not to the Space.
 2. Select **Log in to SharePoint**.
 3. Sign in with your Microsoft account and accept the requested permissions.
 
-<!-- screenshot: SharePoint files tab with the Connect your SharePoint account message -->
+![SharePoint files tab with the Connect your SharePoint account message](../images/space-settings/sharepoint-connect.png){: .border .center}
 
 After you sign in, Microsoft sends you back to the **SharePoint files** tab.
 
@@ -62,8 +62,6 @@ Flotiq never changes or deletes files in SharePoint.
 2. In **Document library**, select a library.
 3. Find the file. Use **Search SharePoint files...** to filter by name.
 4. Select **Import file** on the file card.
-
-<!-- screenshot: SharePoint files tab with a site, a library and file cards -->
 
 Flotiq downloads the file and adds it to the Media Library. Images are saved as images,
 other files as files. The same upload rules and plan limits apply as for files you

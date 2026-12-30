@@ -37,7 +37,7 @@ plugin.
 3. Select **Save and finish**.
 4. Select **Save** in the top bar of `Space Settings`.
 
-<!-- screenshot: Set up Content Translations window, Languages step -->
+![Set up Content Translations window, Languages step](images/translations-languages.png){: .border .center}
 
 Choose as the default language the one most of your content is written in. The
 default language is the language of the object's main fields. Changing it later does
@@ -50,7 +50,7 @@ DeepL status and automatically translated fields. Use **Manage** to change them.
 - **Languages** - languages, default language and translated content types,
 - **DeepL** - the API key and the fields DeepL translates.
 
-<!-- screenshot: Content Translations section with configuration tiles -->
+![Content Translations section with the configuration tiles](images/translations-tiles.png){: .border .center}
 
 ### Turn translations on for one content type
 
@@ -69,7 +69,7 @@ objects stay in the default language and the other languages start empty.
 In the object form of a translated content type, a bar with language tabs appears
 above the fields. The default language is always the first tab.
 
-<!-- screenshot: content object form with language tabs and the Translate button -->
+![Content object form with language tabs](images/translations-object-tabs.png){: .border .center}
 
 - The default language tab edits the main fields of the object.
 - When you open another language for the first time, Flotiq creates the translation
@@ -144,7 +144,7 @@ Flotiq asks whether to remove the translation fields:
   content type and deletes all translations of its objects. This cannot be undone.
 - **Keep translation fields** - cancels the change.
 
-<!-- screenshot: Do you want to remove translation fields? window -->
+![Do you want to remove translation fields? window](images/translations-remove-fields.png){: .border .center}
 
 ## Translations in the API
 

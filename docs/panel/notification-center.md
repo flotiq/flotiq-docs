@@ -18,7 +18,7 @@ The notification center shows announcements from the Flotiq team, for example ne
 
 The notification list opens below the icon.
 
-<!-- screenshot: Dashboard top bar with the bell icon and the open notification list (3 entries, one marked as new) -->
+![Notification list opened from the bell icon](images/notification-center.png){: .border .center}
 
 The bell icon is available on the Dashboard only. It is not shown on other pages of the Panel.
 

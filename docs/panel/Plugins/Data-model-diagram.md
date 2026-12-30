@@ -12,8 +12,6 @@ The Data model diagram plugin draws the Content Type Definitions of your Space a
 Type is a card with its fields, and relation fields are lines that connect the cards. Use it to understand an unfamiliar
 Space, to plan changes to your data model, or to share the structure of your content with your team.
 
-<!-- screenshot: the Data model page with several Content Type cards, relation lines, the type list on the left and the toolbar on top -->
-
 ## Installing the Data model diagram plugin
 
 Find `Plugins` in the sidebar and select it.
@@ -23,12 +21,8 @@ Find `Plugins` in the sidebar and select it.
 On the next screen, find `Data model diagram` in the plugin library and click the plus icon next to it to install and
 enable the plugin.
 
-<!-- screenshot: Data model diagram in the plugin library with the install (plus) icon -->
-
 After installation, a new **Data model** item appears in the sidebar, below **Plugins**. Click it to open the diagram.
 The diagram opens on its own page in the editor.
-
-<!-- screenshot: sidebar with the Data model item below Plugins -->
 
 The plugin needs the following permissions, which you accept when you install it:
 
@@ -103,8 +97,6 @@ The export always contains the whole diagram with all visible Content Types, not
 Hidden Content Types are not exported. A spinner shows while the image is being prepared, which can take a moment for
 large data models.
 
-<!-- screenshot: the Export menu open with PNG image, SVG image and Print… -->
-
 ## Plugin settings
 
 The gear button in the toolbar opens the Plugins page. Click **Manage** next to `Data model diagram` to see:
@@ -113,8 +105,6 @@ The gear button in the toolbar opens the Plugins page. Click **Manage** next to 
 * information about the saved layout: when it was saved, how many card positions it holds and how many Content Types it
   hides,
 * **Remove saved layout**, which deletes the shared layout from the plugin settings.
-
-<!-- screenshot: the Manage modal of the Data model diagram plugin with the saved layout information -->
 
 The plugin follows the light and dark mode of the editor.
 

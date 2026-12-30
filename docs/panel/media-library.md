@@ -49,7 +49,7 @@ To edit a file, click the edit button on the file in `Uploaded files`. The `Edit
 
 Save the form to keep changes to the name, `title`, `alt`, and variants. Replacing the file is saved separately, as described below.
 
-<!-- screenshot: Edit Media screen with the file details panel and the Replace file button -->
+![Edit Media screen with the Replace file button](images/media-edit.png){: .border .center}
 
 ### Replace a file
 
@@ -63,7 +63,7 @@ To replace a file:
 4. Click `Replace`.
 5. Flotiq asks you to confirm and shows in how many places the file is used. Click `Replace` again to confirm.
 
-<!-- screenshot: Replace file modal with the accepted extension hint -->
+![Replace file window](images/media-replace-file.png){: .border .center}
 
 The new file must have the same extension and the same file type (MIME type) as the current file. For example, you can replace a `.png` file only with another PNG image. To change the file type, upload a new file instead.
 

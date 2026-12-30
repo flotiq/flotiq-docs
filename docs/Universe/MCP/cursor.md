@@ -40,15 +40,11 @@ Add the Flotiq server to the file:
 ```
 { data-search-exclude }
 
-<!-- screenshot: Cursor Settings, MCP section with the flotiq server listed -->
-
 ### 2. Sign in
 
 Open **Cursor Settings &rarr; MCP**. The `flotiq` server shows that it needs a login. Click **Connect** (or **Login**).
 Cursor opens the Flotiq [authorization flow](index.md#authentication) in your browser, where you pick the Space and the
 access scope.
-
-<!-- screenshot: the flotiq server in Cursor Settings with the Connect / Needs login button -->
 
 After you sign in, the server shows a green status and the list of Flotiq tools.
 

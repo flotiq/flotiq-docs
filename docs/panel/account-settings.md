@@ -48,7 +48,7 @@ You change the language in `Profile Settings -> Language`:
 
 The Panel switches to the new language right after saving. Flotiq stores the language in your user account, so the Panel opens in this language in every browser after you log in.
 
-<!-- screenshot: Profile Settings form with the Language dropdown open (English, Polish) -->
+![Profile Settings with the Language dropdown open](images/profile-language.png){: .border .center}
 
 Organization Admins can set the language of other users in `Users`, in the same `Language` field of the user form. When you invite a new user, the language is set to English by default. Change it before you send the invitation if the user prefers Polish, because the invitation e-mail uses this language.
 

@@ -135,8 +135,6 @@ The CLI creates these Content Types in your Space:
 
 Editors create section objects and add them to the `sections` field of a page in the order in which they should appear.
 
-<!-- screenshot: a Page object form in Flotiq with several sections in the sections field -->
-
 ## Available sections
 
 | Section          | Content Type                  | Use it for                                                      |

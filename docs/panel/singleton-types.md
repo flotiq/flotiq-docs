@@ -24,7 +24,7 @@ Singletons are built into the content type editor and need no plugin.
 2. Turn on **Singleton**.
 3. Select **Save**.
 
-<!-- screenshot: content type definition editor with the Singleton switch -->
+![Content type definition form with the Singleton switch](images/ctd-autosave-singleton.png){: .border .center}
 
 You can turn on **Singleton** only when the content type has at most one object. If it
 has more, delete the extra objects first.
@@ -37,7 +37,7 @@ When you open a singleton content type in `Content`, Flotiq skips the object lis
 - if there is no object yet, the form for a new object opens. After you save it,
   Flotiq switches to the editor of that object.
 
-<!-- screenshot: singleton object editor opened from the Content menu -->
+![Singleton object editor opened from the Content menu](images/singleton-editor.png){: .border .center}
 
 If you cannot create objects of the type and it has no object yet, you see the empty
 object list instead.

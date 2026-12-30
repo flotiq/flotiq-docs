@@ -41,7 +41,7 @@ to the user who started it.
 2. Open the actions menu in the top bar and select **Export to ZIP**.
 3. Select **Start export**.
 
-<!-- screenshot: Edit Space view with the actions menu open (Export to ZIP, Import from ZIP, Synchronize Space, Delete) -->
+![Edit Space actions menu](../images/space-settings/space-actions-menu.png){: .border .center}
 
 When the ZIP file is ready, you get the e-mail **Your export is ready to download**.
 It shows how many content type definitions and content objects were exported and
@@ -70,7 +70,7 @@ do not exist yet and updates the ones that do, depending on the imported data.
 2. Drop the ZIP file into the window, or select **Choose file**.
 3. Select **Import**.
 
-<!-- screenshot: Import Space modal with the drag and drop area -->
+![Import Space window](../images/space-settings/import-space.png){: .border .center}
 
 Requirements for the file:
 
@@ -95,7 +95,7 @@ Space you start in (the source) to the Space you select (the target).
 3. In **Select a Space**, choose the target Space.
 4. Select **Synchronize**.
 
-<!-- screenshot: Synchronize Space modal with the Select a Space dropdown -->
+![Synchronize Space window](../images/space-settings/synchronize-space.png){: .border .center}
 
 !!! warning
     Synchronization writes to the target Space. Check that you selected the right

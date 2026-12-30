@@ -16,7 +16,7 @@ The **Manage Space Data** section in [Space Settings](index.md) has two actions:
 
 To open it, go to `Space Settings` and scroll to **Manage Space Data**.
 
-<!-- screenshot: Space Settings, Manage Space Data section with both buttons -->
+![Manage Space Data section](../images/space-settings/manage-data.png){: .border .center}
 
 ## Fill in demo data
 
@@ -30,7 +30,7 @@ content types of its own and no media.
    and a link to a live demo and the source code, if available.
 3. Select **Use this template**.
 
-<!-- screenshot: template selection window -->
+![Template selection window](../images/space-settings/demo-templates.png){: .border .center}
 
 Flotiq copies the template's content type definitions, content objects and media into
 the Space. This takes a moment. When it finishes, the page reloads with the new
@@ -60,7 +60,7 @@ Space has no content.
    of the `Space Settings` page.
 3. Select **Clear Space Data**.
 
-<!-- screenshot: Clear Space Data confirmation window with the Space ID field -->
+![Clear Space Data confirmation window](../images/space-settings/clear-space-data.png){: .border .center}
 
 !!! danger
     This action cannot be undone. Export the Space first if you may need the data

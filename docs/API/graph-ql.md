@@ -39,6 +39,23 @@ As in the whole Flotiq API, you can pass your API Key in the following way:
 
 GraphQL API endpoints are unavailable for the User Defined (scoped) API keys.
 
+### GraphQL explorer
+
+The Flotiq Panel links to a GraphQL explorer, where you can write and run GraphQL queries against your Space in the browser. Use it to explore the schema of your content types and test queries before you add them to your application.
+
+To open the explorer, click `GraphQL explorer` in the left menu of the Panel, below `API Docs`. The explorer opens in a new browser tab.
+
+![Left menu with the GraphQL explorer item](../panel/images/menu-graphql-explorer.png){: .border .center}
+
+The explorer is authenticated with the read-only application API key of the current Space. The key is passed in the `auth_token` query parameter of the explorer URL. Because of that:
+
+- you can run queries, but you cannot change data,
+- if you regenerate the read-only key, open the explorer again from the Panel menu to use the new key,
+- do not share the explorer URL, because it contains your API key.
+
+!!! note
+    If you do not see `GraphQL explorer` in the menu, click `Show advanced options` at the bottom of the menu. The Panel hides developer tools such as `API Keys`, `API Docs`, and `GraphQL explorer` for users who chose a work type other than `Developer` during onboarding.
+
 
 ### Get GraphQL Schema
 

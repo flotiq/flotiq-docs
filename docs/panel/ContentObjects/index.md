@@ -57,38 +57,13 @@ By clicking on a version entry, you can open a Version Diff window, where the cu
 
 ![Version diff](../images/VersionDiff.png){: .center .border}
 
-## Collaboration (beta)
+## Collaboration and autosave
 
-Flotiq supports collaboration when users edit the same Content Object.
-The feature is currently in beta and works in the Content Object form.
-You can enable this feature in `Space Settings` from the left menu.
+Several users can edit the same Content Object at the same time, and Flotiq can save your changes automatically every 2 minutes. See [Collaboration and autosave](./collaboration-and-autosave.md).
 
-![](../images/SpaceSettings.png){: .center .width25 .border}
+## Content object tables
 
-To save changes in Collaboration settings, you need to click `Save` button in right top corner of the form.
-
-![](../images/SpaceSettingsCollaboration.png){: .center .width75 .border}
-
-When more than one user opens the same Content Object form, the editor shows who else is editing that object.
-It also shows their changes directly in the form.
-
-![](../images/Collaboration.png){: .center .width75 .border}
-
-Collaboration is available only in the Content Object form.
-If more than one person changes an object, clicking `Save` saves all current changes at once.
-All saved changes are attributed to the user who clicked `Save`.
-
-## Thumbnails in content object grids
-
-Flotiq displays image thumbnails directly in the content object grid for any content type that includes a media field.
-No plugin or extra configuration is required.
-
-When a content object contains an image, the grid shows a preview thumbnail instead of a generic link icon.
-Clicking the thumbnail opens a modal with a larger version of the image.
-
-![Thumbnails in Flotiq content object grid](../images/thumbnails/grid.png){: .center .width75 .border}
-
-![Thumbnail modal in Flotiq](../images/thumbnails/modal.png){: .center .width75 .border}
+Each Content Type has a table of its objects, with filters, sorting, column settings, and image thumbnails. See [Content object tables](./object-tables.md).
 
 ## Mass edit
 

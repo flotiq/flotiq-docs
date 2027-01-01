@@ -240,6 +240,7 @@ nav:
       - 'VS Code Copilot': Universe/MCP/copilot.md
       - 'Codex': Universe/MCP/codex.md
       - 'GitHub Copilot CLI': Universe/MCP/copilot-cli.md
+      - 'Automatio': Universe/MCP/automatio.md
     - 'Gatsby': Universe/gatsby.md
     - 'Meta-API': Universe/metaapi.md
     - 'Postman': Universe/postman.md

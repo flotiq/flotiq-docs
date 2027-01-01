@@ -112,6 +112,7 @@ language, for example:
 * [VS Code Copilot](copilot.md)
 * [Codex](codex.md)
 * [GitHub Copilot CLI](copilot-cli.md)
+* [Automatio](automatio.md)
 
 Any other MCP-compatible client will work as well - point it at the server URL above and complete the OAuth flow.
 
